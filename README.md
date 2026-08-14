@@ -192,11 +192,6 @@ Full reference list in [`docs/references.md`](docs/references.md).
 
 ---
 
-## 👤 Author
-
-**Sahil** — Third Year Computer Engineering Student
-Built as an academic project exploring applied AIOps and LLM-based incident response.
-
 ## 📄 License
 
 MIT License — see [`LICENSE`](LICENSE) for details.
